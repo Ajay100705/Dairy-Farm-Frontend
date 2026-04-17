@@ -1,0 +1,9 @@
+export { default as Dashboard } from './Dashboard';
+export { default as Animals } from './Animals';
+export { default as MilkProduction } from './MilkProduction';
+export { default as DairyProducts } from './DairyProducts';
+export { default as WasteManagement } from './WasteManagement';
+export { default as Orders } from './Orders';
+export { default as Reports } from './Reports';
+export { default as Expenses } from './Expenses';
+export { default as Settings } from './Settings';
